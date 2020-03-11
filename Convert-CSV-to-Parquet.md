@@ -1,7 +1,7 @@
 * Checkout https://github.com/apache/parquet-mr/tree/master/parquet-cli 
 * mvn clean install -DskipTests
 * cd parquet-cli
-> $ java -cp target/classes; target/dependency/* org.apache.parquet.cli.Main convert-csv <PathToCSV>\Data.csv -o <Path>\Data.parquet
+> $ hadoop jar target/parquet-cli-1.12.0-SNAPSHOT-runtime.jar org.apache.parquet.cli.Main convert-csv Test.csv -o Test.parquet
 
 Prerequisite:
 HADOOP_HOME is already set in the environment
